@@ -8,7 +8,7 @@ Offline trajectory planning & fail-closed feedback validation
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Mode](https://img.shields.io/badge/Mode-Offline_Only-0F766E?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)
+![License](https://img.shields.io/badge/License-MITNC--1.1-64748B?style=flat-square)
 
 [快速开始](#快速开始) · [功能与结构](#功能与结构) · [公开范围](#公开范围) · [English](#english)
 
@@ -16,7 +16,7 @@ Offline trajectory planning & fail-closed feedback validation
 
 ---
 
-这是围绕灵龙机器人控制实践整理的独立开源工具层，提供位置参考轨迹生成、关节反馈检查和合成数据演示，便于学习、测试与扩展。Python 标准库即可运行。
+这是围绕灵龙机器人控制实践整理的独立源代码可用工具层，提供位置参考轨迹生成、关节反馈检查和合成数据演示，便于学习、测试与扩展。Python 标准库即可运行。
 
 代码不建立网络连接、不调用硬件，也不包含实机通信适配器。示例中的坐标、关节值与阈值均为任意合成值，不能作为实机配置。
 
@@ -75,9 +75,9 @@ print(decision.allowed, decision.reasons)
 | --- | --- |
 | 独立编写的通用计算与反馈检查代码 | 现场地址、账户、主机路径与设备标识 |
 | 任意合成值与离线示例 | 原始日志、抓包、照片和运行记录 |
-| 单元测试、说明与 MIT 许可证 | 厂商源码、SDK、设备协议与通信适配器 |
+| 单元测试、说明与 MITNC-1.1 许可证 | 厂商源码、SDK、设备协议与通信适配器 |
 
-本仓库采用独立 Git 历史，仅纳入本目录列出的公开文件。MIT 许可只适用于本仓库代码与文档，不授予任何第三方软件或设备的权利。
+本仓库采用独立 Git 历史，仅纳入本目录列出的公开文件。MITNC-1.1 不授予任何第三方软件或设备的权利。
 
 ## English
 
@@ -87,4 +87,14 @@ Run `python3 -m linglong_toolkit` for the demo and `python3 -m unittest discover
 
 The public implementation has no network or hardware transport. It excludes deployment settings, identifiers, captures, operational records, vendor code and device protocols. Demo values are synthetic. It does not perform IK, collision checking, orientation planning or actuator control, and a successful feedback check is not authorization to move hardware. This public version has not been validated on a physical robot.
 
-Licensed under [MIT](LICENSE).
+Licensed under [MITNC-1.1](LICENSE).
+
+## 许可证范围 / License scope
+
+本仓库中由 DylanYeung0929 有权重新授权的原创内容采用 [MITNC-1.1](LICENSE)。第三方代码、依赖、合作成果、数据集、赛题、游戏内容、图片、字体和其他素材仍适用各自的原有许可与权利声明。MITNC-1.1 是源代码可用许可证，不是 OSI 认可的开源许可证。
+
+Original material in this repository that DylanYeung0929 has the right to relicense is available under [MITNC-1.1](LICENSE). Third-party code, dependencies, jointly authored works, datasets, problem statements, game content, images, fonts and other assets remain subject to their own licenses and rights. MITNC-1.1 is source-available, not an OSI-approved open-source license.
+
+此前按 [MIT 许可证发布的版本](https://github.com/DylanYeung0929/linglong-robot-toolkit/blob/6f7936ac5411d91300372c76d40476b7d236e3f1/LICENSE)仍受其原有许可约束；本次变更不撤销既有授权。
+
+Previously released versions under the [MIT License](https://github.com/DylanYeung0929/linglong-robot-toolkit/blob/6f7936ac5411d91300372c76d40476b7d236e3f1/LICENSE) remain subject to their original terms; existing grants are not revoked.
